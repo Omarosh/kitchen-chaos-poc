@@ -1,0 +1,5 @@
+{
+  "name": "kitchen-chaos-party",
+  "main": "party/server.ts",
+  "compatibilityDate": "2026-03-23"
+}
